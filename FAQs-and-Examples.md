@@ -19,3 +19,25 @@ Assert.AreEqual(num, 1234UL);
 // or..
 Assert.AreEqual(num, (UInt64)1234);
 ```
+
+***
+
+### Performing ECSign, ECRecover, message signing
+```cs
+// Create a personal message hash the same way as eth_sign (using the "\x19Ethereum Signed Message:\n" prefix).
+byte[] messageHash = SolidityUtil.HashPersonalMessage("hello world");
+
+var privateKey = "0x150a5bb56e818a0a59cb327a0d92a799a06c1b850b04d4f355d712ec89a31b75";
+
+// Sign the message and returns the signature object parts (byte[] R, byte[] S, byte V).
+var signature = SolidityUtil.ECSign(messageHash, privateKey);
+
+// Recover the public key from the message and signature.
+var recoveredPublicKey = SolidityUtil.ECRecover(messageHash, signature);
+
+// Get the account Address of the public key.
+var recoveredAddress = SolidityUtil.PublicKeyToAddress(recoveredPublicKey);
+
+// Test that recovered address matches the private key.
+Assert.Equal(SolidityUtil.PrivateKeyToAddress(privateKey), recoveredAddress);
+```

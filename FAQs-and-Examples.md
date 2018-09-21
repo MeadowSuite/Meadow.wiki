@@ -86,6 +86,8 @@ var packedValuesHash = SolidityUtil.PackAndHash(
     (SolidityType.UInt256, amount));
 ```
 
+***
+
 ### RLP Encoding
 ```cs
 

@@ -41,3 +41,18 @@ var recoveredAddress = SolidityUtil.PublicKeyToAddress(recoveredPublicKey);
 // Test that recovered address matches the private key.
 Assert.Equal(SolidityUtil.PrivateKeyToAddress(privateKey), recoveredAddress);
 ```
+
+***
+
+### EC signature format conversions
+```cs
+byte[] messageHash = SolidityUtil.HashPersonalMessage("hello world");
+var privateKey = "0x150a5bb56e818a0a59cb327a0d92a799a06c1b850b04d4f355d712ec89a31b75";
+var signature = SolidityUtil.ECSign(messageHash, privateKey);
+
+// Convert signature object into the serialized byte array format:
+var signatureSerialized = SolidityUtil.SignatureToRpcFormat(signature);
+
+// Convert the serialized signature back into the signature parts:
+var signatureObject = SolidityUtil.SignatureFromRpcFormat(signatureSerialized);
+```

@@ -177,3 +177,26 @@ var start = DateTimeOffset.UtcNow.ToUnixTimeSeconds();
 // Create DateTime UTC based on Unix timestamp, add 100 days and convert back to Unix timestamp in seconds
 var start = (DateTimeOffset.FromUnixTimeSeconds(1408346285) + TimeSpan.FromDays(100)).ToUnixTimeSeconds(); 
 ```
+
+***
+
+### Testing ABI correctness
+A strongly typed ABI object array is exposed on the contract which can be used to verify a contract interface/implementation.
+
+```cs
+var testEvent = from a in _contract.Abi
+                where a.Type == AbiType.Event
+                where a.Name == "TestEvent"
+                select a;
+
+Assert.IsTrue(testEvent.Any());
+
+var balancesFunction = from a in _contract.Abi
+                       where a.Type == AbiType.Function
+                       where a.Name == "balance"
+                       where a.Inputs.SingleOrDefault()?.Type == "address"
+                       where a.Outputs.SingleOrDefault()?.Type == "uint256"
+                       select a;
+
+Assert.IsTrue(balancesFunction.Any());
+```

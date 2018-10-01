@@ -152,5 +152,3 @@ Starting test execution, please wait...
 Total tests: 3. Passed: 3. Failed: 0. Skipped: 0.
 Test Run Successful.
 ```
-
-<img src="https://meadowsuite.com/img/final.gif" width="700" />

@@ -58,7 +58,7 @@ Run `dotnet build` and you should see a `GeneratedContracts` directory with gene
 
 Create a `.cs` file in your project directory to add our contract test code. For example `HelloWorldTests.cs`.
 
-Create a test class. The following example will deploys our contract, tests a function call result, and test a transaction execution and validate its event log.
+Create a test class. The following example will deploy our contract, test a function call result, and test a transaction execution and validate its event log.
 
 ```cs
 using Meadow.Contract;
@@ -146,7 +146,7 @@ namespace MyProject
 
 ### Run tests
 
-Run the command `dotnet test` in your project directory. If successful you should see..
+Run the command `dotnet test` in your project directory. If successful you should see:
 ```
 Starting test execution, please wait...
 Total tests: 3. Passed: 3. Failed: 0. Skipped: 0.

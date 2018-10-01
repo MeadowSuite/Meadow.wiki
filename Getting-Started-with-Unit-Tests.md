@@ -76,9 +76,16 @@ namespace MyProject
 
         // Perform the system setup (only needed once in the project).
         [AssemblyInitialize]
-        static public async Task Init(TestContext testContext)
+        public static async Task Init(TestContext testContext)
         {
             await Global.Init(testContext);
+        }
+
+        // This triggers the coverage report generation (only needed once in the project).
+        [AssemblyCleanup]
+        public static async Task Cleanup()
+        {
+            await Global.Cleanup();
         }
 
         protected override async Task BeforeEach()

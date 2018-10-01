@@ -14,6 +14,8 @@ Example:
 dotnet new console --name MyProject
 ```
 
+### Add the Meadow package
+
 Add the Meadow unit testing framework package with the command `dotnet add package Meadow.UnitTestTemplate`
 
 ```bash
@@ -21,11 +23,15 @@ cd MyProject
 dotnet add package Meadow.UnitTestTemplate
 ```
 
+### Create a Solidity contract source directory 
+
 Create a directory named `contracts` to place your Solidity source files (the directory _must_ be named `contracts`).
 
 ```bash
 mkdir contracts
 ```
+
+### Add .sol sources
 
 Add your Solidity source files to the `contracts` directory.
 
@@ -46,12 +52,15 @@ contract HelloWorld {
 }
 ```
 
-Run `dotnet build` and you should see a `GeneratedContracts` directory with generated source files matching your Solidity contracts. In our example we'll have `GeneratedContracts/HelloWorld.sol.cs`.
+### Build project
 
+Run `dotnet build` and you should see a `GeneratedContracts` directory with generated source files matching your Solidity contracts. In our example we'll have a `GeneratedContracts/HelloWorld.sol.cs`.
+
+### Create a C# test for contract interaction 
 
 Create a `.cs` file in your project directory to add our contract test code. For example `HelloWorldTests.cs`.
 
-Write a test class that 1) deploys our contract, 2) tests a function call result, and 3) tests a transaction execution and its event log.
+Create a test class. The follow example will deploys our contract, tests a function call result, and test a transaction execution and validate its event log.
 
 ```cs
 using Meadow.Contract;
@@ -137,6 +146,12 @@ namespace MyProject
 }
 ```
 
+### Run tests
 
-Temp - command to add latest beta package 
-dotnet add package Meadow.UnitTestTemplate -v 0.3.185-beta -s https://www.myget.org/F/hosho/api/v3/index.json
+Run the command `dotnet test` in your project directory. If successful you should see..
+```
+Starting test execution, please wait...
+Total tests: 3. Passed: 3. Failed: 0. Skipped: 0.
+Test Run Successful.
+```
+

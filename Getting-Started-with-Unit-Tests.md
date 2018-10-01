@@ -46,7 +46,7 @@ contract HelloWorld {
 }
 ```
 
-Run `dotnet build` and you should see a `GeneratedContracts` directory with generated source files matching your Solidity contracts.
+Run `dotnet build` and you should see a `GeneratedContracts` directory with generated source files matching your Solidity contracts. In our example we'll have `GeneratedContracts/HelloWorld.sol.cs`.
 
 
 Create a `.cs` file in your project directory to add our contract test code. For example `HelloWorldTests.cs`.
@@ -54,7 +54,9 @@ Create a `.cs` file in your project directory to add our contract test code. For
 Write a test class that 1) deploys our contract, 2) tests a function call result, and 3) tests a transaction execution and its event log.
 
 ```cs
+using Meadow.Contract;
 using Meadow.JsonRpc.Types;
+using Meadow.UnitTestTemplate;
 using Microsoft.VisualStudio.TestTools.UnitTesting;
 using System.Threading.Tasks;
 
@@ -74,16 +76,46 @@ namespace MyProject
         [TestMethod]
         public async Task ValidateCallResult()
         {
-// TODO..
+            // Call the renderHelloWorld function and get the return value.
+            var callResult = await _contract.renderHelloWorld().Call();
+
+            // Validate the return value is what we expect.
+            Assert.AreEqual("Hello world", callResult);
         }
 
         [TestMethod]
         public async Task ValidateTransactionEventResult()
         {
-// TODO..
+            // Execute the renderHelloWorld function as a transaction and get the receipt.
+            var receipt = await _contract.renderHelloWorld().TransactionReceipt();
+
+            // Get the event log from receipt that we are expecting.
+            var eventLog = receipt.FirstEventLog<HelloWorld.HelloEvent>();
+
+            // Validate the event log arg is what we expect.
+            Assert.AreEqual("Hello world", eventLog._message);
         }
+        
+        [TestMethod]
+        public async Task ValidateTransactionSender()
+        {
+            // An array of accounts is available as:
+            var fromAccount = Accounts[5];
 
+            // An RPC client instance is available, example:
+            var balance = await RpcClient.GetBalance(fromAccount, BlockParameterType.Latest);
 
+            // By default the first RPC account is used for calls and transactions.
+            // We can specify which account to use with TransactionParams..
+            var txParams = new TransactionParams { From = Accounts[5] };
+            var receipt = await _contract.renderHelloWorld().TransactionReceipt(txParams);
+
+            // Validate the msg.sender as echoed back in our example event log matches.
+            var eventLog = receipt.FirstEventLog<HelloWorld.HelloEvent>();
+            Assert.AreEqual(eventLog._sender, fromAccount);
+        }
+    }
+}
 ```
 
 

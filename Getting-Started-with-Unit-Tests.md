@@ -2,8 +2,6 @@
 # Install Prerequisites
 
 * [.NET Core SDK](https://www.microsoft.com/net/download) (>2.1.4)
-* [Visual Studio Code](https://code.visualstudio.com/) (>1.27)
-* [C# Extension for VSCode](https://marketplace.visualstudio.com/items?itemName=ms-vscode.csharp)
 
 ### Setup Project
 

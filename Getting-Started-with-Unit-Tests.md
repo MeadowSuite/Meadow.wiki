@@ -3,14 +3,15 @@
 
 * [.NET Core SDK](https://www.microsoft.com/net/download) (>2.1.4)
 * [Visual Studio Code](https://code.visualstudio.com/) (>1.27)
+* [C# Extension for VSCode](https://marketplace.visualstudio.com/items?itemName=ms-vscode.csharp)
 
 ### Setup Project
 
-Open command line / terminal and create a new C# unit test project with the command `dotnet new console --name YOUR_PROJECT_NAME`
+Open command line / terminal and create a new C# project with the command `dotnet new console --name YOUR_PROJECT_NAME`
 
 Example:
 ```bash
-dotnet new mstest --name MyProject
+dotnet new console --name MyProject
 ```
 
 Add the Meadow unit testing framework package with the command `dotnet add package Meadow.UnitTestTemplate`
@@ -45,6 +46,45 @@ contract HelloWorld {
 }
 ```
 
+Run `dotnet build` and you should see a `GeneratedContracts` directory with generated source files matching your Solidity contracts.
+
+
+Create a `.cs` file in your project directory to add our contract test code. For example `HelloWorldTests.cs`.
+
+Write a test class that 1) deploys our contract, 2) tests a function call result, and 3) tests a transaction execution and its event log.
+
+```cs
+using Meadow.JsonRpc.Types;
+using Microsoft.VisualStudio.TestTools.UnitTesting;
+using System.Threading.Tasks;
+
+namespace MyProject
+{
+    [TestClass]
+    public class HelloWorldTests : ContractTest
+    {
+        HelloWorld _contract;
+
+        protected override async Task BeforeEach()
+        {
+            // Deploy our test contract
+            _contract = await HelloWorld.New(RpcClient);
+        }
+
+        [TestMethod]
+        public async Task ValidateCallResult()
+        {
+// TODO..
+        }
+
+        [TestMethod]
+        public async Task ValidateTransactionEventResult()
+        {
+// TODO..
+        }
+
+
+```
 
 
 Temp - command to add latest beta package 

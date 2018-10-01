@@ -67,6 +67,13 @@ namespace MyProject
     {
         HelloWorld _contract;
 
+        // Perform the system setup (only needed once in the project).
+        [AssemblyInitialize]
+        static public async Task Init(TestContext testContext)
+        {
+            await Global.Init(testContext);
+        }
+
         protected override async Task BeforeEach()
         {
             // Deploy our test contract
@@ -86,11 +93,19 @@ namespace MyProject
         [TestMethod]
         public async Task ValidateTransactionEventResult()
         {
-            // Execute the renderHelloWorld function as a transaction and get the receipt.
-            var receipt = await _contract.renderHelloWorld().TransactionReceipt();
+            // Execute the renderHelloWorld function as a transaction.
+            var txHash = await _contract.renderHelloWorld().SendTransaction();
+
+            // Get the transaction receipt.
+            var receipt = await RpcClient.GetTransactionReceipt(txHash);
 
             // Get the event log from receipt that we are expecting.
             var eventLog = receipt.FirstEventLog<HelloWorld.HelloEvent>();
+
+            // Optionally, the above steps can be shorted to..
+            eventLog = await _contract
+                .renderHelloWorld()
+                .FirstEventLog<HelloWorld.HelloEvent>();
 
             // Validate the event log arg is what we expect.
             Assert.AreEqual("Hello world", eventLog._message);
@@ -103,14 +118,18 @@ namespace MyProject
             var fromAccount = Accounts[5];
 
             // An RPC client instance is available, example:
-            var balance = await RpcClient.GetBalance(fromAccount, BlockParameterType.Latest);
+            var balance = await RpcClient.GetBalance(
+                fromAccount, 
+                BlockParameterType.Latest);
 
             // By default the first RPC account is used for calls and transactions.
             // We can specify which account to use with TransactionParams..
             var txParams = new TransactionParams { From = Accounts[5] };
-            var receipt = await _contract.renderHelloWorld().TransactionReceipt(txParams);
+            var receipt = await _contract
+                .renderHelloWorld()
+                .TransactionReceipt(txParams);
 
-            // Validate the msg.sender as echoed back in our example event log matches.
+            // Validate the msg.sender as set in our example event log.
             var eventLog = receipt.FirstEventLog<HelloWorld.HelloEvent>();
             Assert.AreEqual(eventLog._sender, fromAccount);
         }

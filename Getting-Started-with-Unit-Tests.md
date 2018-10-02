@@ -159,3 +159,9 @@ Starting test execution, please wait...
 Total tests: 3. Passed: 3. Failed: 0. Skipped: 0.
 Test Run Successful.
 ```
+
+### View coverage report
+
+A `Report` directory will be created in your project directory after the unit tests have ran.
+
+Open the `Report/index.html` file in a web browser to see the Solidity code coverage report.

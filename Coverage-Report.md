@@ -4,7 +4,7 @@ The coverage report generator is an automatically generated coverage report of a
 
 The index.html page shows a table of all `.sol` files present in the contracts directory with percentages and current number of lines, branches and functions that have been covered. Below the table is a list of all tests contained in the `.cs` file, sorted by their respective `TestClass.` An icon is displayed to the left of the test name showing a passing or failing result, and to the right is the amount of time it took to run the test. 
 
-![Index Page](https://i.imgur.com/gwGLG0B.png)
+![Index Page](https://i.imgur.com/B5utGyW.png)
 ## Coverage Page
 
 Clicking on any of the individual files listed on the index page will open the generated coverage view for that file. 

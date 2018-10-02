@@ -13,17 +13,19 @@ Clicking on any of the individual files listed on the index page will open the g
 The status bar along the top of the page shows the number of lines, branches, and functions that have been covered along with percentages of their totals.
 
 ### Documented Coverage Types 
-* Color coded line coverage, green for lines that have been hit, red for lines that have not been hit, and yellow for lines that are unhittable in their current implementation. 
+#### Color coded line coverage
+
+* Each line will be highlighted depending on how it has been tested. Green is shown for lines that have been hit, red for lines that have not been hit, and yellow for lines that are unhittable in their current implementation. 
 ![Green coverage](https://i.imgur.com/2nXDTlr.png)
 ![Red coverage](https://i.imgur.com/IpJLG6G.png)
-* Number of times each line was run
+#### Number of times each line was run
 
 Going down the lefthand side of each page is a code line count with a display of how many times that line has been run during testing.
 
-![Number of times covered](https://i.imgur.com/BP96iYQ.png)
-* If and Else branch icons
+![Number of times covered](https://i.imgur.com/mXDqW2f.png)
+#### If and Else branch icons
 
-To the left of the code are icons representing any conditional statement branches.
+* To the left of the code are icons representing any conditional statement branches.
 
 A red null symbol is displayed if the function has not been hit and neither branch has been satisfied. 
 

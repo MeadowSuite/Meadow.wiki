@@ -16,7 +16,7 @@ The status bar along the top of the page shows the number of lines, branches, an
 
 Each line will be highlighted depending on how it has been tested. Green is shown for lines that have been hit, red for lines that have not been hit, and yellow for lines that are unhittable in their current implementation. 
 
-![Green coverage](https://i.imgur.com/oL7mF1M.png)![Red coverage](https://i.imgur.com/qzDvarT.png)
+![Coverage](https://i.imgur.com/undefined.png)
 ### Number of times each line was run
 
 Going down the lefthand side of each page is a code line count with a display of how many times that line has been run during testing.

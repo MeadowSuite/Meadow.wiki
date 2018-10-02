@@ -9,6 +9,7 @@ The index.html page shows a table of all `.sol` files present in the contracts d
 
 Clicking on any of the individual files listed on the index page will open the generated coverage view for that file. 
 ![Coverage Page](https://i.imgur.com/p1xt4Jg.png)
+
 The status bar along the top of the page shows the number of lines, branches, and functions that have been covered along with percentages of their totals.
 
 ## Documented Coverage Types 

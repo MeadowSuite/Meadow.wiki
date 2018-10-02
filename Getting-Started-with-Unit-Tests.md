@@ -74,13 +74,6 @@ namespace MyProject
     {
         HelloWorld _contract;
 
-        // Perform the system setup (only needed once in the project).
-        [AssemblyInitialize]
-        public static async Task Init(TestContext testContext)
-        {
-            await Global.Init(testContext);
-        }
-
         // This triggers the coverage report generation (only needed once in the project).
         [AssemblyCleanup]
         public static async Task Cleanup()

@@ -1,6 +1,7 @@
 # Automated Coverage Report Generator
 
 ### Index 
+
 The index.html page shows a table of all `.sol` files present in the contracts directory with percentages and current number of lines, branches and functions that have been covered. Below the table is a list of all tests contained in the `.cs` file, sorted by their respective `TestClass.` An icon is displayed to the left of the test name showing a passing or failing result, and to the right is the amount of time it took to run the test. 
 
 ![Index Page](https://i.imgur.com/gwGLG0B.png)
@@ -16,11 +17,14 @@ The status bar along the top of the page shows the number of lines, branches, an
 ![Green coverage](https://i.imgur.com/2nXDTlr.png)
 ![Red coverage](https://i.imgur.com/IpJLG6G.png)
 * Number of times each line was run
+
 Going down the lefthand side of each page is a code line count with a display of how many times that line has been run during testing.
 
 ![Number of times covered](https://i.imgur.com/BP96iYQ.png)
 * If and Else branch icons
+
 To the left of the code are icons representing any conditional statement branches.
+
 A red null symbol is displayed if the function has not been hit and neither branch has been satisfied. 
 ![Null symbol](https://i.imgur.com/4K1M7Yl.png)
 

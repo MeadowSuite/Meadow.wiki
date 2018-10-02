@@ -26,18 +26,18 @@ Going down the lefthand side of each page is a code line count with a display of
 
 To the left of the code are icons representing any conditional statement branches.
 
-A red null symbol is displayed if the function has not been hit and neither branch has been satisfied. 
+* A red null symbol is displayed if the function has not been hit and neither branch has been satisfied. 
 
 ![Null symbol](https://i.imgur.com/4K1M7Yl.png)
 
-An I is shown if the statement failed or reverted and did not satisfy the `if` condition.
+* An I is shown if the statement failed or reverted and did not satisfy the `if` condition.
 
 ![If icon](https://i.imgur.com/5H86N9k.png)
 
-And an E is shown if the statement was successfully passed but still has an unsatisfied `else` condition.
+* And an E is shown if the statement was successfully passed but still has an unsatisfied `else` condition.
 
 ![Else icon](https://i.imgur.com/zlsZkcg.png)
 
-A green checkmark denotes that all conditional requirements have been met.
+* A green checkmark denotes that all conditional requirements have been met.
 
 ![Checkmark](https://i.imgur.com/k0fYE2P.png)

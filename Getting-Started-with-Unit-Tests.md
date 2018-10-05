@@ -69,6 +69,8 @@ using System.Threading.Tasks;
 
 namespace MyProject
 {
+    // Inherit from 'ContractTest' to be provided with an RpcClient, 
+    // Accounts, and several other useful features.
     [TestClass]
     public class HelloWorldTests : ContractTest
     {

@@ -81,6 +81,8 @@ namespace MyProject
             await Global.Cleanup();
         }
 
+        // Method is ran before each test (all tests are ran in isolation).
+        // This is an appropriate area to do contract deployment.
         protected override async Task BeforeEach()
         {
             // Deploy our test contract

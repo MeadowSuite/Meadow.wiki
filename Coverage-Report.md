@@ -42,3 +42,7 @@ To the left of the code are icons representing any conditional statement branche
 * A green checkmark denotes that all conditional requirements have been met.
 
 ![Checkmark](https://i.imgur.com/k0fYE2P.png)
+
+
+**Example Coverage Report**
+![Coverage report](https://raw.githubusercontent.com/MeadowSuite/meadow-docs/master/images/coverage_report.gif)

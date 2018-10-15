@@ -41,3 +41,6 @@ Open a .sol source file from your `contracts` directory and set breakpoints in a
 Select the debug panel again, ensure the correct configuration is selected, and click the green play button.
 
 The unit tests will be executed and your breakpoint will be hit.
+
+
+![Solidity Debugger Extension](https://raw.githubusercontent.com/MeadowSuite/meadow-docs/master/images/solidity_debugger.gif)

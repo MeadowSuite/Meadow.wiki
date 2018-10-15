@@ -157,8 +157,16 @@ Total tests: 3. Passed: 3. Failed: 0. Skipped: 0.
 Test Run Successful.
 ```
 
+If using VS Code you can use the Omnisharp C# extension to have inline test execution shortcuts. At the top of each `TestClass` will be a `Run All` shortcut that will run all tests within that class. Alternatively, each test can be run individually by using the `Run Test` shortcut for any given test. 
+
+**Running all tests**
+![Run All Tests](https://raw.githubusercontent.com/MeadowSuite/meadow-docs/master/images/vscode_run_all.gif)
+
+**Running a single test**
+![Run One Test](https://raw.githubusercontent.com/MeadowSuite/meadow-docs/master/images/vscode_run_one.gif)
+
 ### View coverage report
 
-A `Report` directory will be created in your project directory after the unit tests have ran.
+A `Report` directory will be created in your project directory after the unit tests have run.
 
 Open the `Report/index.html` file in a web browser to see the Solidity code coverage report.

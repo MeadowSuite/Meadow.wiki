@@ -1,6 +1,7 @@
 * What is Meadow?
   * Meadow is an integrated Ethereum implementation and tool suite focused on Solidity testing and development.
 * What does Meadow do?
+  * Meadow provides an intuitive framework for writing C# to perform contract deployments, transactions, function calls, RPC requests, and more. Meadow includes a personal Ethereum test node that is automatically set up during test executions.
 * Is Meadow open source? 
   * Meadow is completely open source, licensed under GLP-3.0.
 * What language was Meadow written in?
@@ -11,21 +12,15 @@
 
 * What is .NET Core?
   * .NET Core is a cross-platform version of .NET for building websites, services, and console apps.
-* What is solidity testing?
 * What can I do with Meadow?
-* What can’t I do with Meadow?
-* Why did you create Meadow?
+* Why was Meadow created?
 
 
 * Do I need to trust you to have built meadow correctly to catch all problems with my smart contract? 
-* How proprietary is meadow? 
-* Can I purchase the source code now or any time in the future? 
 * Does meadow run on the main net or a test net or both? 
 * What types of smart contracts can it test? 
 * Does it only work on ethereum based smart contracts?
  * 
-* When you say it is for "testing and development" what does that mean? 
-* If a new version of Meadow is created do i get my smart contract tested again?
 
 
 * What are the benefits of using Meadow?

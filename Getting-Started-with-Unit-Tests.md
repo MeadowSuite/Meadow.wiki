@@ -160,10 +160,10 @@ Test Run Successful.
 If using VS Code you can use the Omnisharp C# extension to have inline test execution shortcuts. At the top of each `TestClass` will be a `Run All` shortcut that will run all tests within that class. Alternatively, each test can be run individually by using the `Run Test` shortcut for any given test. 
 
 **Running all tests**
-![Run All Tests](https://raw.githubusercontent.com/MeadowSuite/meadow-docs/master/images/vscode_run_all.gif)
+![Run All Tests](https://raw.githubusercontent.com/MeadowSuite/meadow-docs/master/images/vscode_run_all2.gif)
 
 **Running a single test**
-![Run One Test](https://raw.githubusercontent.com/MeadowSuite/meadow-docs/master/images/vscode_run_one.gif)
+![Run One Test](https://raw.githubusercontent.com/MeadowSuite/meadow-docs/master/images/vscode_run_one2.gif)
 
 ### View coverage report
 

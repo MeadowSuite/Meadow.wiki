@@ -1,16 +1,16 @@
 * What is Meadow?
-** Meadow is an integrated Ethereum implementation and tool suite focused on Solidity testing and development.
+  * Meadow is an integrated Ethereum implementation and tool suite focused on Solidity testing and development.
 * What does Meadow do?
 * Is Meadow open source? 
-** Meadow is completely open source, licensed under GLP-3.0.
+  * Meadow is completely open source, licensed under GLP-3.0.
 * What language was Meadow written in?
- * Meadow was written entirely in cross-platform C# using the .NET core
+  * Meadow was written entirely in cross-platform C# using the .NET core
 * Why should I use Meadow?
 * Is getting started with Meadow difficult?
- * Meadow is extremely easy to set up. Including downloading the required .NET Meadow packages, a project can be started in under one minute.
+  * Meadow is extremely easy to set up. Including downloading the required .NET Meadow packages, a project can be started in under one minute.
 
 * What is .NET Core?
- * .NET Core is a cross-platform version of .NET for building websites, services, and console apps.
+  * .NET Core is a cross-platform version of .NET for building websites, services, and console apps.
 * What is solidity testing?
 * What can I do with Meadow?
 * What can’t I do with Meadow?

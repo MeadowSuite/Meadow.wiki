@@ -26,8 +26,14 @@ Meadow is extremely easy to set up. Including downloading the required .NET Mead
 .NET Core is a cross-platform version of .NET for building websites, services, and console apps.
 
 #### What can I do with Meadow?
-#### Do I need to trust you to have built meadow correctly to catch all problems with my smart contract? 
-#### Does meadow run on the main net or a test net or both? 
-#### What types of smart contracts can it test? 
+#### Will Meadow automatically catch every issue within my smart contract? 
+Meadow on its own will not catch any issues. Meadow is the software used to write and run unit tests against your contract, and it is up to the auditor(s) to accurately test against your contract.
+
+#### Does Meadow run on the main net or a test net or both?
+Meadow deploys its contracts on a private test node (Meadow.TestNodeServer), which is handled by a custom Ethereum implementation (Meadow.EVM).
+
+#### What types of smart contracts can it test?
+Currently, Meadow has full support for Ethereum based contracts written in Solidity, and with several minor adjustments can handle protocols forked off of Ethereum.
+
 #### Does it only work on ethereum based smart contracts?
 

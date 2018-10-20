@@ -12,7 +12,7 @@ Create an `app.config` file in your project directory (next to your `.csproj` fi
     <!-- See https://solidity.readthedocs.io/en/v0.4.25/using-the-compiler.html for information on this solc optimizer setting. A value of "0" means default / no optimization. -->
     <add key="SolcOptimizer" value="0" />
 
-    <!-- Specify this options to use your own test node. Requires using the [ParallelTestClass] attribute on test classes. -->
+    <!-- Specify this options to use your own test node. Requires using the [ParallelTestClass] attribute on test classes. Warning: the test node must support the special "snapshot" and "revert" RPC calls, such as Ganache. -->
     <add key="ExternalNodeHost" value="localhost:7545"/>
 
     <!-- By default if an external node host is provided, then tests will be ran against both Meadow's own test RPC node, as well as the externally specified one. Set this to "True" to disable. -->

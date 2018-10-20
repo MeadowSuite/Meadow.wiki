@@ -62,11 +62,12 @@ public static class GlobalSetup
     [AssemblyInitialize]
     public static void Init()
     {
-        // Directories or exact contract files can be excluded.
+        // Exclude .sol files from the html coverage report.
+        // Directories or exact files can be excluded.
         Global.HideSolidityFromReport(
             "Migrations.sol", 
-            "lib_example/TestContracts", 
-            "lib_example/ignore.sol"
+            "lib/TestContracts", 
+            "lib/ignore.sol"
         );
 
         // Gas limit in wei.

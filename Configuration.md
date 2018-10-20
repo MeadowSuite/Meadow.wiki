@@ -1,5 +1,5 @@
 ### Configuration
-Create an `app.config` file in your project directory (next to your `.csproj` file). Specify configuration values with the following format:
+Create an `app.config` file in your project directory (next to your `.csproj` file). See the following example for the xml format and the available options:
 
 ```xml
 <?xml version="1.0" encoding="utf-8" ?>

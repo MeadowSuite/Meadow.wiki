@@ -17,7 +17,15 @@ Create an `app.config` file in your project directory (next to your `.csproj` fi
 ```
 
 ### Specifying Solc Version
-The latest solc version is included by default. If a `.sol` file specifies a Solidity version without the caret (see https://solidity.readthedocs.io/en/v0.4.25/layout-of-source-files.html#version-pragma)
+A specific version of solc is required if a `.sol` file specifies a Solidity version without the caret (see https://solidity.readthedocs.io/en/v0.4.25/layout-of-source-files.html#version-pragma).
+
+For example: `pragma solidity 0.4.22;`
+
+The latest solc version is included in the Meadow test harness by default. If a `.sol` is hard targeting an older version then you must include the [SolcNet.Legacy](https://www.nuget.org/packages/SolcNet.Legacy) package in your project.
+
+Example of how to add this package to your project from the command line: `dotnet add package SolcNet.Legacy`
+
+The solc version must then be specified in the project's `app.config` file (see above example). Note: the solc version setting is evaluated during build time and thus cannot be set programmatically (see below), it must be set in the `app.config`.
 
 ### Programmatic Configuration
 

@@ -60,10 +60,10 @@ PS> Update-Config -SolcOptimizer 200
 
 #### Using an external RPC server
 
-This example uses the Kovan testnet provided by Infura.io's public JSON-RPC over https service.
+This example uses the Rinkeby testnet provided by Infura.io's public JSON-RPC over https service.
 
 ```pwsh
-PS> Update-Config -NetworkHost https://kovan.infura.io:443
+PS> Update-Config -NetworkHost https://rinkeby.infura.io:443
 ```
 
 Another example using a geth node running on the local machine with the default RPC port 8545:

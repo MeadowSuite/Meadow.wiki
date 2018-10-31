@@ -80,7 +80,7 @@ namespace MyProject
         [AssemblyCleanup]
         public static async Task Cleanup()
         {
-            await Global.Cleanup();
+            await Global.GenerateCoverageReport();
         }
 
         // Method is ran before each test (all tests are ran in isolation).

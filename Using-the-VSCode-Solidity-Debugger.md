@@ -6,7 +6,7 @@
 
 ---
 
-### Setup a test project
+### Setup a unit test project
 First, follow the [quick guide to setting up a Solidity test project using Meadow](https://github.com/MeadowSuite/Meadow/wiki/Getting-Started-with-Unit-Tests).
 
 ### Install the Solidity Debugger Extension

@@ -3,7 +3,21 @@
 
 * [.NET Core SDK](https://www.microsoft.com/net/download) (>2.1.4)
 
-### Setup Project
+
+#### [Optional] Load Example Project
+
+An already setup project can be pulled in with a couple quick commands. Open command line / terminal and run the following commands inside a empty directory for your project.
+
+```bash
+dotnet new --install Meadow.ProjectTemplate
+dotnet new meadow
+```
+
+Skip down to _[Run Tests](#run-tests)_ or continue to the next step will show you how to setup a project from scratch. 
+
+-----
+
+### Create New Project
 
 Open command line / terminal and create a new C# project with the command `dotnet new console --name YOUR_PROJECT_NAME`
 

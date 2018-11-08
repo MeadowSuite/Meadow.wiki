@@ -2,6 +2,7 @@
 
 * [.NET Core SDK](https://www.microsoft.com/net/download) (>2.1.4)
 * [Visual Studio Code](https://code.visualstudio.com/) (>1.27)
+* [Solidity Debugger Extension for VSCode](https://marketplace.visualstudio.com/items?itemName=hosho.solidity-debugger)
 
 
 # Debugging using only Solidity
@@ -25,10 +26,6 @@
 
 ### Setup a unit test project
 First, follow the [quick guide to setting up a Solidity test project using Meadow](https://github.com/MeadowSuite/Meadow/wiki/Getting-Started-with-Unit-Tests).
-
-### Install the Solidity Debugger Extension
-
-https://marketplace.visualstudio.com/items?itemName=hosho.solidity-debugger
 
 ### Install the C# Extension for VSCode
 

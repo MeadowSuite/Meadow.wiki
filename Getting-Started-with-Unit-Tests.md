@@ -13,7 +13,7 @@ dotnet new --install Meadow.ProjectTemplate
 dotnet new meadow
 ```
 
-Skip down to _[Run Tests](#run-tests)_ or continue to the next step will show you how to setup a project from scratch. 
+Skip down to _[Run Tests](#run-tests)_ or continue to the next step to setup a project from scratch. 
 
 -----
 
